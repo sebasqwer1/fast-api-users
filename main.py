@@ -5,7 +5,7 @@ import mysql.connector
 app = FastAPI()
 
 app = FastAPI(
-    title="Mi API de Usuarios",
+    title="Mi API de Usuarios Fast Api",
     description="API para consultar y gestionar usuarios en la base de datos.",
     version="1.0.0"
 )
